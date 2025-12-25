@@ -1,0 +1,143 @@
+.model-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto auto;
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+  padding: 40px;
+  background: #f9f9f9;
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.model-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.main {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.left {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.right {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.bottom {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.model-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.part {
+  pointer-events: all;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.part:hover,
+.part.active {
+  fill-opacity: 0.2;
+  stroke-width: 3px;
+}
+
+.tooltip.fixed {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  z-index: 100;
+  max-width: 250px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.2s ease-out;
+  transform: translateY(-50%);
+}
+
+.tooltip h4 {
+  margin: 0 0 5px 0;
+  color: gold;
+  font-size: 16px;
+}
+
+.tooltip p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+
+/* 📱 Адаптив */
+@media (max-width: 768px) {
+  .model-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+  }
+
+  .main,
+  .left,
+  .right,
+  .bottom {
+    grid-column: 1;
+  }
+}
+
+.description-toggle {
+  cursor: pointer;
+  color: #0066cc;
+  text-decoration: underline;
+  margin-bottom: 5px;
+}
+
+.dropdown {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.dropdown.open {
+  max-height: 200px;
+  opacity: 1;
+}

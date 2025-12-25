@@ -1,0 +1,85 @@
+
+.site-footer {
+    background-color: #1e2a38;
+    color: #fff;
+    padding: 40px 20px 20px;
+    font-family: sans-serif;
+}
+    
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+    
+.footer-column {
+    flex: 1 1 250px;
+    margin: 10px;
+}
+    
+.footer-column h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #3498db;
+}
+    
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+    
+.footer-column ul li {
+    margin-bottom: 8px;
+
+}   
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+    
+.footer-column ul li a:hover {
+    color: #fff;
+}
+    
+.footer-column form {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-top: 10px; 
+}
+    
+.footer-column input[type="email"] {
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    flex: 1;
+}
+    
+.footer-column button {
+    background-color: #3498db;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+    
+.footer-column button:hover {
+    background-color: #2980b9;
+}
+    
+.footer-bottom {
+    border-top: 1px solid #2c3e50;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+}
+    
+    
